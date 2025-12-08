@@ -26,7 +26,7 @@ int main() {
             cout << "1. Savings\n2. Current\nChoose type: ";
             cin >> type;
 
-            // ⭐ AUTO-GENERATE ACCOUNT NUMBER
+            //AUTO-GENERATE ACCOUNT NUMBER
             int accNo = bank.generateAccountNumber();
 
             cout << "Generated Account Number: " << accNo << endl;
@@ -94,7 +94,7 @@ int main() {
                 cout << "Account not found.\n";
         }
 
-        // ⭐ DELETE ACCOUNT OPTION
+        //DELETE ACCOUNT OPTION
         else if (choice == 5) {
             int accNo;
             cout << "Enter Account Number to delete: ";

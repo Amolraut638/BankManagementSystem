@@ -28,7 +28,7 @@ public:
         return nullptr;
     }
 
-    // ⭐ NEW DELETE FUNCTION
+    //delete function
     bool deleteAccount(int accNo) {
         for (auto it = accounts.begin(); it != accounts.end(); ++it) {
             if ((*it)->getAccNo() == accNo) {
